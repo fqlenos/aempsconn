@@ -1,9 +1,24 @@
-"""Package: CIMA-related modules."""
+"""Deprecated 1.1.1 package of the resources; use the attributes of :class:`aempsconn.AempsConn`."""
 
-from .material import Material
-from .medicamento import Medicamento
-from .medicamentos import Medicamentos
-from .notas import Notas
-from .presentaciones import Presentaciones
-from .registro_cambios import RegistroCambios
-from .vmpp import Vmpp
+from aempsconn._compat import warn_deprecated
+from aempsconn.resources import (
+    Material,
+    Medicamento,
+    Medicamentos,
+    Notas,
+    Presentaciones,
+    RegistroCambios,
+    Vmpp,
+)
+
+__all__ = [
+    "Material",
+    "Medicamento",
+    "Medicamentos",
+    "Notas",
+    "Presentaciones",
+    "RegistroCambios",
+    "Vmpp",
+]
+
+warn_deprecated("aempsconn.modules", "the attributes of `aempsconn.AempsConn`, such as `client.medicamentos`")

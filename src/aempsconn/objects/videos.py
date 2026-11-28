@@ -1,12 +1,10 @@
-"""Module for the 'Videos' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from datetime import datetime
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.videos import VideoModel
 
-from pydantic import BaseModel, HttpUrl
+__all__ = [
+    "VideoModel",
+]
 
-
-class VideoModel(BaseModel):
-    titulo: str
-    url: HttpUrl
-    video: HttpUrl
-    fecha: datetime
+warn_deprecated("aempsconn.objects.videos", "`aempsconn.models`")

@@ -1,25 +1,10 @@
-"""Module for the 'Registro Cambios' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from datetime import datetime
-from typing import Literal
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.registro_cambios import RegistroCambiosModel
 
-from pydantic import BaseModel, Field
+__all__ = [
+    "RegistroCambiosModel",
+]
 
-
-class RegistroCambiosModel(BaseModel):
-    nregistro: str
-    fecha: datetime
-    cambio: list[
-        Literal[
-            "estado",
-            "comerc",
-            "prosp",
-            "ft",
-            "psum",
-            "notasSeguridad",
-            "matinf",
-            "otros",
-            "fotos",
-        ]
-    ]
-    tipoCambio: int = Field(ge=1, le=4)
+warn_deprecated("aempsconn.objects.registro_cambios", "`aempsconn.models`")

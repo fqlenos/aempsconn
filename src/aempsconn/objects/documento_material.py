@@ -1,11 +1,10 @@
-"""Module for the 'Documento Material' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from datetime import datetime
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.documento_material import DocumentoMaterialModel
 
-from pydantic import BaseModel, HttpUrl
+__all__ = [
+    "DocumentoMaterialModel",
+]
 
-
-class DocumentoMaterialModel(BaseModel):
-    nombre: str
-    url: HttpUrl
-    fecha: datetime
+warn_deprecated("aempsconn.objects.documento_material", "`aempsconn.models`")

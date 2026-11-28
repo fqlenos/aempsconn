@@ -1,39 +1,18 @@
-"""Module for filtering the 'Registro Cambios'."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.query`."""
 
-from ..utils.filter import Date, Filterable, Integer, Text
+from aempsconn._compat import warn_deprecated
+from aempsconn.query.registro_cambios import (
+    Fecha,
+    NumRegistro,
+    Pagina,
+    RegistroCambiosFilter,
+)
 
+__all__ = [
+    "Fecha",
+    "NumRegistro",
+    "Pagina",
+    "RegistroCambiosFilter",
+]
 
-class Fecha(Date["RegistroCambiosFilter"]):
-    def __init__(self, instance: "RegistroCambiosFilter") -> None:
-        key: str = "fecha"
-        super().__init__(key=key, instance=instance)
-
-
-class NumRegistro(Text["RegistroCambiosFilter"]):
-    def __init__(self, instance: "RegistroCambiosFilter") -> None:
-        key: str = "nregistro"
-        super().__init__(key=key, instance=instance)
-
-
-class Pagina(Integer["RegistroCambiosFilter"]):
-    def __init__(self, instance: "RegistroCambiosFilter") -> None:
-        key: str = "pagina"
-        super().__init__(key=key, instance=instance)
-
-
-class RegistroCambiosFilter(Filterable):
-
-    def __init__(self) -> None:
-        super().__init__()
-
-    @property
-    def fecha(self) -> "Fecha":
-        return Fecha(instance=self)
-
-    @property
-    def nregistro(self) -> "NumRegistro":
-        return NumRegistro(instance=self)
-
-    @property
-    def pagina(self) -> "Pagina":
-        return Pagina(instance=self)
+warn_deprecated("aempsconn.filter.registro_cambios", "`aempsconn.query`")

@@ -1,19 +1,14 @@
-"""Module for filtering the 'Materiales'."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.query`."""
 
-from ..utils.filter import Filterable, Text
+from aempsconn._compat import warn_deprecated
+from aempsconn.query.material import (
+    MaterialFilter,
+    NumRegistro,
+)
 
+__all__ = [
+    "MaterialFilter",
+    "NumRegistro",
+]
 
-class NumRegistro(Text["MaterialFilter"]):
-    def __init__(self, instance: "MaterialFilter") -> None:
-        key: str = "nregistro"
-        super().__init__(key=key, instance=instance)
-
-
-class MaterialFilter(Filterable):
-
-    def __init__(self) -> None:
-        super().__init__()
-
-    @property
-    def nregistro(self) -> "NumRegistro":
-        return NumRegistro(instance=self)
+warn_deprecated("aempsconn.filter.material", "`aempsconn.query`")

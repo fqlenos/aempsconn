@@ -1,12 +1,10 @@
-"""Module for the 'Foto' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from datetime import datetime
-from typing import Literal
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.foto import FotoModel
 
-from pydantic import BaseModel, HttpUrl
+__all__ = [
+    "FotoModel",
+]
 
-
-class FotoModel(BaseModel):
-    tipo: Literal["materialas", "formafarmac"]
-    url: HttpUrl
-    fecha: datetime
+warn_deprecated("aempsconn.objects.foto", "`aempsconn.models`")

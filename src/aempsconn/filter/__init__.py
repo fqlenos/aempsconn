@@ -1,10 +1,40 @@
-"""Package: Filters for different modules."""
+"""Deprecated 1.1.1 package of the filter objects; use :mod:`aempsconn.query`."""
 
-from .maestras import MaestrasFilter
-from .material import MaterialFilter
-from .medicamento import MedicamentoFilter
-from .medicamentos import MedicamentosFilter
-from .nota import NotaFilter
-from .presentaciones import PresentacionesFilter
-from .registro_cambios import RegistroCambiosFilter
-from .vmpp import VmppFilter
+from aempsconn._compat import warn_deprecated
+from aempsconn.query import (
+    MaestrasFilter,
+    MaterialFilter,
+    MedicamentoFilter,
+    MedicamentosFilter,
+    NotaFilter,
+    PresentacionesFilter,
+    RegistroCambiosFilter,
+    VmppFilter,
+)
+from aempsconn.query.operators import (
+    Bool,
+    Date,
+    Filter,
+    Filterable,
+    Integer,
+    Text,
+)
+
+__all__ = [
+    "Bool",
+    "Date",
+    "Filter",
+    "Filterable",
+    "Integer",
+    "MaestrasFilter",
+    "MaterialFilter",
+    "MedicamentoFilter",
+    "MedicamentosFilter",
+    "NotaFilter",
+    "PresentacionesFilter",
+    "RegistroCambiosFilter",
+    "Text",
+    "VmppFilter",
+]
+
+warn_deprecated("aempsconn.filter", "`aempsconn.query`")

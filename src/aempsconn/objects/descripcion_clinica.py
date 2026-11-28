@@ -1,11 +1,10 @@
-"""Module for the 'Descripción Clínica' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from pydantic import BaseModel
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.descripcion_clinica import DescripcionClinicaModel
 
+__all__ = [
+    "DescripcionClinicaModel",
+]
 
-class DescripcionClinicaModel(BaseModel):
-    vmp: str
-    vmpDesc: str
-    vmpp: str
-    vmppDesc: str
-    presComerc: int
+warn_deprecated("aempsconn.objects.descripcion_clinica", "`aempsconn.models`")
