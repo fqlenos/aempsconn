@@ -1,4 +1,0 @@
--r requirements.txt
-pre-commit==4.0.1
-pydoclint==0.5.10
-flake8==7.1.1
