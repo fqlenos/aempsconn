@@ -1,23 +1,12 @@
-"""Module for retrieving information from 'Registro Cambios' endpoint."""
+"""Deprecated 1.1.1 module; use ``client.registro_cambios`` of :class:`aempsconn.AempsConn`."""
 
-from typing import Any
+from aempsconn._compat import warn_deprecated
+from aempsconn.resources.registro_cambios import RegistroCambios
 
-from ..filter.registro_cambios import RegistroCambiosFilter
-from ..objects.registro_cambios import RegistroCambiosModel
-from ..utils.module import BaseModule
-from ..utils.request_handler import ReqHandler
+__all__ = [
+    "RegistroCambios",
+]
 
-
-class RegistroCambios(BaseModule[RegistroCambiosFilter, RegistroCambiosModel]):
-
-    def __init__(self, req_handler: ReqHandler) -> None:
-        super().__init__(req_handler)
-
-    @property
-    def endpoint(self) -> str:
-        return "registroCambios"
-
-    def parse_result(self, data: dict[str, Any]) -> RegistroCambiosModel:
-        if "Es necesario indicar la fecha" in data.values():
-            raise KeyError("You must filter, at least, by `fecha`")
-        return RegistroCambiosModel(**data)
+warn_deprecated(
+    "aempsconn.modules.registro_cambios", "`client.registro_cambios`, an attribute of `aempsconn.AempsConn`"
+)

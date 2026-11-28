@@ -1,21 +1,10 @@
-"""Module for retrieving information from 'Materiales' endpoint."""
+"""Deprecated 1.1.1 module; use ``client.materiales`` of :class:`aempsconn.AempsConn`."""
 
-from typing import Any
+from aempsconn._compat import warn_deprecated
+from aempsconn.resources.material import Material
 
-from ..filter.material import MaterialFilter
-from ..objects.material import MaterialModel
-from ..utils.module import BaseModule
-from ..utils.request_handler import ReqHandler
+__all__ = [
+    "Material",
+]
 
-
-class Material(BaseModule[MaterialFilter, MaterialModel]):
-
-    def __init__(self, req_handler: ReqHandler) -> None:
-        super().__init__(req_handler)
-
-    @property
-    def endpoint(self) -> str:
-        return "materiales"
-
-    def parse_result(self, data: dict[str, Any]) -> MaterialModel:
-        return MaterialModel(**data)
+warn_deprecated("aempsconn.modules.material", "`client.materiales`, an attribute of `aempsconn.AempsConn`")

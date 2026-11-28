@@ -1,21 +1,10 @@
-"""Module for retrieving information from 'Presentaciones' endpoint."""
+"""Deprecated 1.1.1 module; use ``client.presentaciones`` of :class:`aempsconn.AempsConn`."""
 
-from typing import Any
+from aempsconn._compat import warn_deprecated
+from aempsconn.resources.presentaciones import Presentaciones
 
-from ..filter.presentaciones import PresentacionesFilter
-from ..objects.presentacion import PresentacionesModel
-from ..utils.module import BaseModule
-from ..utils.request_handler import ReqHandler
+__all__ = [
+    "Presentaciones",
+]
 
-
-class Presentaciones(BaseModule[PresentacionesFilter, PresentacionesModel]):
-
-    def __init__(self, req_handler: ReqHandler) -> None:
-        super().__init__(req_handler)
-
-    @property
-    def endpoint(self) -> str:
-        return "presentaciones"
-
-    def parse_result(self, data: dict[str, Any]) -> PresentacionesModel:
-        return PresentacionesModel(**data)
+warn_deprecated("aempsconn.modules.presentaciones", "`client.presentaciones`, an attribute of `aempsconn.AempsConn`")

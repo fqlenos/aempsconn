@@ -1,10 +1,10 @@
-"""Module for the 'Seccion' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from pydantic import BaseModel
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.seccion import SeccionModel
 
+__all__ = [
+    "SeccionModel",
+]
 
-class SeccionModel(BaseModel):
-    seccion: str
-    titulo: str
-    orden: int
-    contenido: str
+warn_deprecated("aempsconn.objects.seccion", "`aempsconn.models`")

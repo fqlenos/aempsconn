@@ -1,39 +1,18 @@
-"""Module for filtering the 'Medicamento'."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.query`."""
 
-from ..utils.filter import Filterable, Integer, Text
+from aempsconn._compat import warn_deprecated
+from aempsconn.query.medicamento import (
+    CodNacional,
+    MedicamentoFilter,
+    NumRegistro,
+    Pagina,
+)
 
+__all__ = [
+    "CodNacional",
+    "MedicamentoFilter",
+    "NumRegistro",
+    "Pagina",
+]
 
-class CodNacional(Text["MedicamentoFilter"]):
-    def __init__(self, instance: "MedicamentoFilter") -> None:
-        key: str = "cn"
-        super().__init__(key=key, instance=instance)
-
-
-class NumRegistro(Text["MedicamentoFilter"]):
-    def __init__(self, instance: "MedicamentoFilter") -> None:
-        key: str = "nregistro"
-        super().__init__(key=key, instance=instance)
-
-
-class Pagina(Integer["MedicamentoFilter"]):
-    def __init__(self, instance: "MedicamentoFilter") -> None:
-        key: str = "pagina"
-        super().__init__(key=key, instance=instance)
-
-
-class MedicamentoFilter(Filterable):
-
-    def __init__(self) -> None:
-        super().__init__()
-
-    @property
-    def cn(self) -> "CodNacional":
-        return CodNacional(instance=self)
-
-    @property
-    def nregistro(self) -> "NumRegistro":
-        return NumRegistro(instance=self)
-
-    @property
-    def pagina(self) -> "Pagina":
-        return Pagina(instance=self)
+warn_deprecated("aempsconn.filter.medicamento", "`aempsconn.query`")

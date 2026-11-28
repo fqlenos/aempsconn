@@ -1,49 +1,10 @@
-"""Module for the 'Estado' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from datetime import datetime
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.estado import EstadoModel
 
-from pydantic import BaseModel, field_validator
+__all__ = [
+    "EstadoModel",
+]
 
-
-class EstadoModel(BaseModel):
-    aut: datetime | None = None
-    susp: datetime | None = None
-    rev: datetime | None = None
-
-    @field_validator("aut", "susp", "rev", mode="before")
-    @classmethod
-    def validate_datetime(cls, v: datetime | None) -> datetime | None:
-        """Validate the datetime format or None format.
-
-        Args:
-            v (datetime | None): The input value.
-
-        Returns:
-            datetime | None: Valid return data-type.
-        """
-        if v is None:
-            return None
-
-        try:
-            if isinstance(v, int):
-                try:
-                    return datetime.fromtimestamp(v / 1000)
-
-                except (OSError, ValueError):
-                    return None
-
-            elif isinstance(v, str):
-                try:
-                    return datetime.fromisoformat(v)
-
-                except ValueError:
-                    return None
-
-            elif isinstance(v, datetime):
-                return v
-
-            else:
-                return None
-
-        except (ValueError, TypeError):
-            return None
+warn_deprecated("aempsconn.objects.estado", "`aempsconn.models`")

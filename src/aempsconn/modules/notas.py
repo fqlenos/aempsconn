@@ -1,21 +1,10 @@
-"""Module for retrieving information from 'Notas' endpoint."""
+"""Deprecated 1.1.1 module; use ``client.notas`` of :class:`aempsconn.AempsConn`."""
 
-from typing import Any
+from aempsconn._compat import warn_deprecated
+from aempsconn.resources.notas import Notas
 
-from ..filter.nota import NotaFilter
-from ..objects.nota import NotaModel
-from ..utils.module import BaseModule
-from ..utils.request_handler import ReqHandler
+__all__ = [
+    "Notas",
+]
 
-
-class Notas(BaseModule[NotaFilter, NotaModel]):
-
-    def __init__(self, req_handler: ReqHandler) -> None:
-        super().__init__(req_handler)
-
-    @property
-    def endpoint(self) -> str:
-        return "notas"
-
-    def parse_result(self, data: list[dict[str, Any]]) -> list[NotaModel]:
-        return [NotaModel(**d) for d in data]
+warn_deprecated("aempsconn.modules.notas", "`client.notas`, an attribute of `aempsconn.AempsConn`")

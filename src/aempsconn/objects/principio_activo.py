@@ -1,12 +1,10 @@
-"""Module for the 'Principio Activo' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from pydantic import BaseModel, Field
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.principio_activo import PActivoModel
 
+__all__ = [
+    "PActivoModel",
+]
 
-class PActivoModel(BaseModel):
-    pactivo_id: int = Field(alias="id")
-    codigo: str
-    nombre: str
-    cantidad: str
-    unidad: str
-    orden: int
+warn_deprecated("aempsconn.objects.principio_activo", "`aempsconn.models`")

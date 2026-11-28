@@ -1,21 +1,10 @@
-"""Module for retrieving information from 'Medicamentos' endpoint."""
+"""Deprecated 1.1.1 module; use ``client.medicamentos`` of :class:`aempsconn.AempsConn`."""
 
-from typing import Any
+from aempsconn._compat import warn_deprecated
+from aempsconn.resources.medicamentos import Medicamentos
 
-from ..filter.medicamentos import MedicamentosFilter
-from ..objects.medicamento import MedicamentosModel
-from ..utils.module import BaseModule
-from ..utils.request_handler import ReqHandler
+__all__ = [
+    "Medicamentos",
+]
 
-
-class Medicamentos(BaseModule[MedicamentosFilter, MedicamentosModel]):
-
-    def __init__(self, req_handler: ReqHandler) -> None:
-        super().__init__(req_handler)
-
-    @property
-    def endpoint(self) -> str:
-        return "medicamentos"
-
-    def parse_result(self, data: dict[str, Any]) -> MedicamentosModel:
-        return MedicamentosModel(**data)
+warn_deprecated("aempsconn.modules.medicamentos", "`client.medicamentos`, an attribute of `aempsconn.AempsConn`")

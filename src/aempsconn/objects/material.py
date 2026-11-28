@@ -1,13 +1,10 @@
-"""Module for the 'Material' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from pydantic import BaseModel
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.material import MaterialModel
 
-from .documento_material import DocumentoMaterialModel
-from .videos import VideoModel
+__all__ = [
+    "MaterialModel",
+]
 
-
-class MaterialModel(BaseModel):
-    titulo: str | None = None
-    listaDocsPaciente: list[DocumentoMaterialModel] | None = None
-    listaDocsProfesional: list[DocumentoMaterialModel] | None = None
-    videos: list[VideoModel] | None = None
+warn_deprecated("aempsconn.objects.material", "`aempsconn.models`")

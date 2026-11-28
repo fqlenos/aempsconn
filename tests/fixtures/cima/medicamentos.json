@@ -1,0 +1,235 @@
+{
+  "totalFilas": 193,
+  "pagina": 1,
+  "tamanioPagina": 200,
+  "resultados": [
+    {
+      "nregistro": "68167",
+      "nombre": "METFORMINA CINFA 850 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+      "labtitular": "Laboratorios Cinfa S.A.",
+      "labcomercializador": "Laboratorios Cinfa S.A.",
+      "cpresc": "Medicamento Sujeto A Prescripción Médica",
+      "estado": {
+        "aut": 1163545200000
+      },
+      "comerc": true,
+      "receta": true,
+      "generico": true,
+      "conduc": false,
+      "triangulo": false,
+      "huerfano": false,
+      "biosimilar": false,
+      "nosustituible": {
+        "id": 0,
+        "nombre": "N/A"
+      },
+      "psum": false,
+      "notas": false,
+      "materialesInf": false,
+      "ema": false,
+      "docs": [
+        {
+          "tipo": 1,
+          "url": "https://cima.aemps.es/cima/pdfs/ft/68167/FT_68167.pdf",
+          "urlHtml": "https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html",
+          "secc": true,
+          "fecha": 1742256435000
+        },
+        {
+          "tipo": 2,
+          "url": "https://cima.aemps.es/cima/pdfs/p/68167/P_68167.pdf",
+          "urlHtml": "https://cima.aemps.es/cima/dochtml/p/68167/P_68167.html",
+          "secc": true,
+          "fecha": 1742256447000
+        }
+      ],
+      "fotos": [
+        {
+          "tipo": "materialas",
+          "url": "https://cima.aemps.es/cima/fotos/thumbnails/materialas/68167/68167_materialas.jpg",
+          "fecha": 1547558193000
+        },
+        {
+          "tipo": "formafarmac",
+          "url": "https://cima.aemps.es/cima/fotos/thumbnails/formafarmac/68167/68167_formafarmac.jpg",
+          "fecha": 1547558195000
+        }
+      ],
+      "viasAdministracion": [
+        {
+          "id": 48,
+          "nombre": "VÍA ORAL"
+        }
+      ],
+      "formaFarmaceutica": {
+        "id": 42,
+        "nombre": "COMPRIMIDO RECUBIERTO CON PELÍCULA"
+      },
+      "formaFarmaceuticaSimplificada": {
+        "id": 10,
+        "nombre": "COMPRIMIDO"
+      },
+      "vtm": {
+        "id": 109081006,
+        "nombre": "metformina"
+      },
+      "dosis": "850 mg"
+    },
+    {
+      "nregistro": "83867",
+      "nombre": "METFORMINA NORMON 1000 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+      "labtitular": "Laboratorios Normon S.A.",
+      "labcomercializador": "Laboratorios Normon S.A.",
+      "cpresc": "Medicamento Sujeto A Prescripción Médica",
+      "estado": {
+        "aut": 1551049200000,
+        "susp": 1768562720000
+      },
+      "comerc": false,
+      "receta": true,
+      "generico": true,
+      "conduc": false,
+      "triangulo": false,
+      "huerfano": false,
+      "biosimilar": false,
+      "nosustituible": {
+        "id": 0,
+        "nombre": "N/A"
+      },
+      "psum": false,
+      "notas": false,
+      "materialesInf": false,
+      "ema": false,
+      "docs": [
+        {
+          "tipo": 1,
+          "url": "https://cima.aemps.es/cima/pdfs/ft/83867/FT_83867.pdf",
+          "urlHtml": "https://cima.aemps.es/cima/dochtml/ft/83867/FT_83867.html",
+          "secc": true,
+          "fecha": 1743144020000
+        },
+        {
+          "tipo": 2,
+          "url": "https://cima.aemps.es/cima/pdfs/p/83867/P_83867.pdf",
+          "urlHtml": "https://cima.aemps.es/cima/dochtml/p/83867/P_83867.html",
+          "secc": true,
+          "fecha": 1743144048000
+        },
+        {
+          "tipo": 3,
+          "url": "https://cima.aemps.es/cima/pdfs/ipe/83867/IPE_83867.pdf",
+          "secc": false
+        }
+      ],
+      "fotos": [
+        {
+          "tipo": "materialas",
+          "url": "https://cima.aemps.es/cima/fotos/thumbnails/materialas/83867/83867_materialas.jpg",
+          "fecha": 1710145887000
+        },
+        {
+          "tipo": "formafarmac",
+          "url": "https://cima.aemps.es/cima/fotos/thumbnails/formafarmac/83867/83867_formafarmac.jpg",
+          "fecha": 1710145888000
+        }
+      ],
+      "viasAdministracion": [
+        {
+          "id": 48,
+          "nombre": "VÍA ORAL"
+        }
+      ],
+      "formaFarmaceutica": {
+        "id": 42,
+        "nombre": "COMPRIMIDO RECUBIERTO CON PELÍCULA"
+      },
+      "formaFarmaceuticaSimplificada": {
+        "id": 10,
+        "nombre": "COMPRIMIDO"
+      },
+      "vtm": {
+        "id": 109081006,
+        "nombre": "metformina"
+      },
+      "dosis": "1000 mg"
+    },
+    {
+      "nregistro": "83865",
+      "nombre": "METFORMINA NORMON 850 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+      "labtitular": "Laboratorios Normon S.A.",
+      "labcomercializador": "Laboratorios Normon S.A.",
+      "cpresc": "Medicamento Sujeto A Prescripción Médica",
+      "estado": {
+        "aut": 1551089487000,
+        "susp": 1784277960000
+      },
+      "comerc": false,
+      "receta": true,
+      "generico": true,
+      "conduc": false,
+      "triangulo": false,
+      "huerfano": false,
+      "biosimilar": false,
+      "nosustituible": {
+        "id": 0,
+        "nombre": "N/A"
+      },
+      "psum": false,
+      "notas": false,
+      "materialesInf": false,
+      "ema": false,
+      "docs": [
+        {
+          "tipo": 1,
+          "url": "https://cima.aemps.es/cima/pdfs/ft/83865/FT_83865.pdf",
+          "urlHtml": "https://cima.aemps.es/cima/dochtml/ft/83865/FT_83865.html",
+          "secc": true,
+          "fecha": 1743143965000
+        },
+        {
+          "tipo": 2,
+          "url": "https://cima.aemps.es/cima/pdfs/p/83865/P_83865.pdf",
+          "urlHtml": "https://cima.aemps.es/cima/dochtml/p/83865/P_83865.html",
+          "secc": true,
+          "fecha": 1743143984000
+        },
+        {
+          "tipo": 3,
+          "url": "https://cima.aemps.es/cima/pdfs/ipe/83865/IPE_83865.pdf",
+          "secc": false
+        }
+      ],
+      "fotos": [
+        {
+          "tipo": "materialas",
+          "url": "https://cima.aemps.es/cima/fotos/thumbnails/materialas/83865/83865_materialas.jpg",
+          "fecha": 1601015685000
+        },
+        {
+          "tipo": "formafarmac",
+          "url": "https://cima.aemps.es/cima/fotos/thumbnails/formafarmac/83865/83865_formafarmac.jpg",
+          "fecha": 1601015687000
+        }
+      ],
+      "viasAdministracion": [
+        {
+          "id": 48,
+          "nombre": "VÍA ORAL"
+        }
+      ],
+      "formaFarmaceutica": {
+        "id": 42,
+        "nombre": "COMPRIMIDO RECUBIERTO CON PELÍCULA"
+      },
+      "formaFarmaceuticaSimplificada": {
+        "id": 10,
+        "nombre": "COMPRIMIDO"
+      },
+      "vtm": {
+        "id": 109081006,
+        "nombre": "metformina"
+      },
+      "dosis": "850 mg"
+    }
+  ]
+}

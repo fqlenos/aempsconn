@@ -1,0 +1,28 @@
+{
+  "totalFilas": 11,
+  "pagina": 1,
+  "tamanioPagina": 200,
+  "resultados": [
+    {
+      "vmp": "376701008",
+      "vmpDesc": "Metformina 1.000 mg comprimido",
+      "vmpp": "26861000140109",
+      "vmppDesc": "Metformina 1.000 mg 30 comprimidos",
+      "presComerc": 5
+    },
+    {
+      "vmp": "376701008",
+      "vmpDesc": "Metformina 1.000 mg comprimido",
+      "vmpp": "26871000140101",
+      "vmppDesc": "Metformina 1.000 mg 50 comprimidos",
+      "presComerc": 8
+    },
+    {
+      "vmp": "376701008",
+      "vmpDesc": "Metformina 1.000 mg comprimido",
+      "vmpp": "111541000140102",
+      "vmppDesc": "Metformina 1.000 mg 60 comprimidos",
+      "presComerc": 4
+    }
+  ]
+}

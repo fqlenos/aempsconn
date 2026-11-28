@@ -1,67 +1,68 @@
-name: Check Code Lint & Poetry Configuration
+name: CI
+
 on:
   pull_request:
   push:
     branches:
       - dev
+      - main
+
+permissions:
+  contents: read
+
 jobs:
-  ci:
-    # Set up operating system
+  check:
+    name: make check (Python ${{ matrix.python-version }})
     runs-on: ubuntu-latest
-
-    # Define job steps
+    strategy:
+      fail-fast: false
+      matrix:
+        # The declared minimum (requires-python >= 3.11) up to the newest stable release.
+        python-version: ["3.11", "3.12", "3.13", "3.14", "3.15"]
     steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
 
-      - name: Check-out repository
-        uses: actions/checkout@v4
-
-      - name: Load cached Poetry installation
-        id: cached-poetry
-        uses: actions/cache@v4
+      - name: Install Poetry
+        uses: snok/install-poetry@a783c322200f0519c7926aa6faa857c4e23e9263 # v1.4.2
         with:
-          path: ~/.local
-          key: poetry
-
-      - name: Install poetry
-        if: steps.cached-poetry.outputs.cache-hit != 'true'
-        uses: snok/install-poetry@v1
-        with:
-          version: 1.8.3
+          version: 2.5.2
           virtualenvs-create: true
-          virtualenvs-in-project: false
-          virtualenvs-path: ~/.venv
-          installer-parallel: true
+          virtualenvs-in-project: true
 
-      - name: Install black
-        run: poetry run pip install black
-
-      - name: Restore cached dependencies
-        uses: actions/cache@v4
+      - name: Cache Poetry downloads
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.cache/pypoetry
-          key: ${{ runner.os }}-poetry-${{ hashFiles('**/poetry.lock') }}
+          key: ${{ runner.os }}-py${{ matrix.python-version }}-poetry-${{ hashFiles('poetry.lock') }}
           restore-keys: |
-            ${{ runner.os }}-poetry-
+            ${{ runner.os }}-py${{ matrix.python-version }}-poetry-
 
-      - name: Install package
-        run: poetry install
+      - name: Install dependencies
+        run: make install
 
-      - name: Lint
-        run: |
-          poetry run black --check --diff src/
-          poetry run flake8 src/
+      - name: Run the validation gate
+        run: make check
 
-      #- name: Test with pytest
-      #  run: poetry run pytest tests/ --cov=aempsconn --cov-report=xml
+  dependency-review:
+    name: Dependency review
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
-      #- name: Use Codecov to track coverage
-      #  uses: codecov/codecov-action@v3
-      #  with:
-      #    files: ./coverage.xml # coverage report
-
-      #- name: Build documentation
-      #  run: poetry run make html --directory docs/
+      - name: Review dependency changes
+        uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1

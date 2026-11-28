@@ -1,0 +1,34 @@
+{
+  "totalFilas": 931,
+  "pagina": 1,
+  "tamanioPagina": 200,
+  "resultados": [
+    {
+      "cn": "718816",
+      "nombre": "ATAMAX 25 MG CAPSULAS DURAS EFG 28 cápsulas",
+      "tipoProblemaSuministro": 5,
+      "fini": 1795647600000,
+      "ffin": 1801177200000,
+      "activo": true,
+      "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+    },
+    {
+      "cn": "718821",
+      "nombre": "ATAMAX 80 MG CAPSULAS DURAS EFG 28 cápsulas",
+      "tipoProblemaSuministro": 7,
+      "fini": 1795647600000,
+      "ffin": 1809036000000,
+      "activo": true,
+      "observ": "Se puede solicitar como medicamento extranjero."
+    },
+    {
+      "cn": "714132",
+      "nombre": "BINOCRIT, 8000 UI/0,8 ml, SOLUCION INYECTABLE EN UNA JERINGA PRECARGADA, 6 jeringas precargadas de 0,8 ml con protector de seguridad para la aguja",
+      "tipoProblemaSuministro": 5,
+      "fini": 1795647600000,
+      "ffin": 1797289200000,
+      "activo": true,
+      "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+    }
+  ]
+}

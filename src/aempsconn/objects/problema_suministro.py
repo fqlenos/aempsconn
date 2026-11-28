@@ -1,14 +1,10 @@
-"""Module for the 'Problema Suministro' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from datetime import datetime
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.problema_suministro import ProblemaSuministroModel
 
-from pydantic import BaseModel
+__all__ = [
+    "ProblemaSuministroModel",
+]
 
-
-class ProblemaSuministroModel(BaseModel):
-    cn: str
-    nombre: str
-    fini: datetime
-    ffin: datetime
-    observ: str
-    activo: bool
+warn_deprecated("aempsconn.objects.problema_suministro", "`aempsconn.models`")

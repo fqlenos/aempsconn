@@ -1,11 +1,10 @@
-"""Module for the 'Excipiente' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from pydantic import BaseModel, Field
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.excipiente import ExcipienteModel
 
+__all__ = [
+    "ExcipienteModel",
+]
 
-class ExcipienteModel(BaseModel):
-    excipiente_id: int = Field(alias="id")
-    nombre: str
-    cantidad: str
-    unidad: str
-    orden: int
+warn_deprecated("aempsconn.objects.excipiente", "`aempsconn.models`")

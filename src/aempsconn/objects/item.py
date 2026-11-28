@@ -1,9 +1,10 @@
-"""Module for the 'Item' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from pydantic import BaseModel, Field
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.item import ItemModel
 
+__all__ = [
+    "ItemModel",
+]
 
-class ItemModel(BaseModel):
-    item_id: int = Field(alias="id")
-    nombre: str
-    codigo: str | None = None
+warn_deprecated("aempsconn.objects.item", "`aempsconn.models`")

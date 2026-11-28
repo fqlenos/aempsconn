@@ -1,0 +1,37 @@
+{
+  "totalFilas": 14816,
+  "pagina": 1,
+  "tamanioPagina": 200,
+  "resultados": [
+    {
+      "nregistro": "BE114572",
+      "nombre": "DIANE 35 COMPRIMIDOS RECUBIERTOS",
+      "labtitular": "Bayer",
+      "fecha": 1795161389000,
+      "tipoCambio": 3,
+      "cambio": [
+        "matinf"
+      ]
+    },
+    {
+      "nregistro": "BE114572",
+      "nombre": "DIANE 35 COMPRIMIDOS RECUBIERTOS",
+      "labtitular": "Bayer",
+      "fecha": 1795247793000,
+      "tipoCambio": 3,
+      "cambio": [
+        "matinf"
+      ]
+    },
+    {
+      "nregistro": "BE114572",
+      "nombre": "DIANE 35 COMPRIMIDOS RECUBIERTOS",
+      "labtitular": "Bayer",
+      "fecha": 1795506990000,
+      "tipoCambio": 3,
+      "cambio": [
+        "matinf"
+      ]
+    }
+  ]
+}

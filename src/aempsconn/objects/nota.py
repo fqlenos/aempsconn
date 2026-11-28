@@ -1,21 +1,10 @@
-"""Module for the 'Nota' object."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.models`."""
 
-from datetime import datetime
+from aempsconn._compat import warn_deprecated
+from aempsconn.models.nota import NotaModel
 
-from pydantic import BaseModel, HttpUrl, field_validator
+__all__ = [
+    "NotaModel",
+]
 
-
-class NotaModel(BaseModel):
-    tipo: int
-    num: str
-    referencia: str
-    asunto: str
-    fecha: datetime
-    url: HttpUrl
-
-    @field_validator("tipo")
-    def check_tipo_range(cls, tipo: int) -> int:
-        if tipo != 1:
-            raise ValueError("'Tipo' field must be set to 1")
-
-        return tipo
+warn_deprecated("aempsconn.objects.nota", "`aempsconn.models`")

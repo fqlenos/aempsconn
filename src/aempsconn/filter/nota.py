@@ -1,19 +1,14 @@
-"""Module for filtering the 'Notas'."""
+"""Deprecated 1.1.1 module; use :mod:`aempsconn.query`."""
 
-from ..utils.filter import Filterable, Text
+from aempsconn._compat import warn_deprecated
+from aempsconn.query.nota import (
+    NotaFilter,
+    NumRegistro,
+)
 
+__all__ = [
+    "NotaFilter",
+    "NumRegistro",
+]
 
-class NumRegistro(Text["NotaFilter"]):
-    def __init__(self, instance: "NotaFilter") -> None:
-        key: str = "nregistro"
-        super().__init__(key=key, instance=instance)
-
-
-class NotaFilter(Filterable):
-
-    def __init__(self) -> None:
-        super().__init__()
-
-    @property
-    def nregistro(self) -> "NumRegistro":
-        return NumRegistro(instance=self)
+warn_deprecated("aempsconn.filter.nota", "`aempsconn.query`")

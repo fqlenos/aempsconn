@@ -1,0 +1,43 @@
+{
+  "totalFilas": 7,
+  "pagina": 1,
+  "tamanioPagina": 200,
+  "resultados": [
+    {
+      "idVmp": "376701008",
+      "vmp": "Metformina 1.000 mg comprimido",
+      "vmpps": [
+        {
+          "idVmpp": "26861000140109",
+          "vmpp": "Metformina 1.000 mg 30 comprimidos"
+        },
+        {
+          "idVmpp": "26871000140101",
+          "vmpp": "Metformina 1.000 mg 50 comprimidos"
+        },
+        {
+          "idVmpp": "111541000140102",
+          "vmpp": "Metformina 1.000 mg 60 comprimidos"
+        }
+      ]
+    },
+    {
+      "idVmp": "325279004",
+      "vmp": "Metformina 850 mg comprimido",
+      "vmpps": [
+        {
+          "idVmpp": "26041000140100",
+          "vmpp": "Metformina 850 mg 50 comprimidos"
+        },
+        {
+          "idVmpp": "74641000140103",
+          "vmpp": "Metformina 850 mg 500 comprimidos"
+        },
+        {
+          "idVmpp": "279801000140106",
+          "vmpp": "Metformina 850 mg 60 comprimidos"
+        }
+      ]
+    }
+  ]
+}
