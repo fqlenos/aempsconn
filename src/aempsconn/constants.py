@@ -1,13 +1,13 @@
-"""Module for the constants of the AEMPSconn."""
+"""Shared constants for the aempsconn package."""
 
+from collections.abc import Collection
 from enum import StrEnum
-from typing import Collection, cast
 
-from pydantic import ConfigDict, HttpUrl
+from pydantic import ConfigDict
 
 
 class HttpMethods(StrEnum):
-    """Http Methods allowed in the library."""
+    """HTTP methods supported by the client."""
 
     GET = "GET"
     POST = "POST"
@@ -18,21 +18,16 @@ CONFIG_DICT = ConfigDict(
     from_attributes=True,
     validate_assignment=True,
     arbitrary_types_allowed=True,
-)  # Configuration Dict for the Pydantic's Validate Calls.
+)
 
-
-CIMA_URL: HttpUrl = cast(
-    HttpUrl, "https://cima.aemps.es/cima/rest"
-)  # CIMA Rest API endpoint for the requests.
-
-
-# Constant values for the Retry Http Adapter.
+# Retry values of the 1.1.1 HTTP adapter, kept for reference. The client does not
+# use them: its retry defaults are defined by aempsconn.http.retry.RetryPolicy.
 TOTAL_RETRIES: int = 3
 BACKOFF_FACTOR: float = 0.1
-BACKOFF_MAX: int = 180
+BACKOFF_MAX: float = 180.0
 STATUS_FORCE_LIST: Collection[int] = {500, 501, 502, 503, 504, 520, 525}
 
-# Constant values for the Request
+# CIMA paginated JSON field names (Spanish API contract).
 TOTAL_VALUES = "totalFilas"
 PAGE_SIZE = "tamanioPagina"
 RESULTS = "resultados"
