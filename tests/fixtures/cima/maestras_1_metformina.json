@@ -1,0 +1,19 @@
+{
+  "totalFilas": 2,
+  "pagina": 1,
+  "tamanioPagina": 200,
+  "resultados": [
+    {
+      "id": 1359,
+      "idSpor": "100000085448",
+      "codigo": "1359A",
+      "nombre": "METFORMINA"
+    },
+    {
+      "id": 1359,
+      "idSpor": "100000091366",
+      "codigo": "1359CH",
+      "nombre": "METFORMINA HIDROCLORURO"
+    }
+  ]
+}

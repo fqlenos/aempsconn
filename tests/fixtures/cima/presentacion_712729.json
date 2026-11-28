@@ -1,0 +1,121 @@
+{
+  "nregistro": "51347",
+  "cn": "712729",
+  "nombre": "ASPIRINA C 400 mg/240 mg COMPRIMIDOS EFERVESCENTES , 10 comprimidos",
+  "pactivos": "ACETILSALICILICO ACIDO, ASCORBICO ACIDO",
+  "labtitular": "Bayer Hispania S.L.",
+  "labcomercializador": "N/A",
+  "cpresc": "Sin Receta",
+  "estado": {
+    "aut": 107737200000
+  },
+  "comerc": true,
+  "conduc": false,
+  "receta": false,
+  "generico": false,
+  "triangulo": false,
+  "huerfano": false,
+  "biosimilar": false,
+  "nosustituible": {
+    "id": 0,
+    "nombre": "N/A"
+  },
+  "psum": false,
+  "notas": false,
+  "materialesInf": false,
+  "ema": false,
+  "docs": [
+    {
+      "tipo": 1,
+      "url": "https://cima.aemps.es/cima/pdfs/ft/51347/FT_51347.pdf",
+      "secc": false
+    },
+    {
+      "tipo": 2,
+      "url": "https://cima.aemps.es/cima/pdfs/p/51347/P_51347.pdf",
+      "secc": false
+    }
+  ],
+  "fotos": [
+    {
+      "tipo": "materialas",
+      "url": "https://cima.aemps.es/cima/fotos/thumbnails/materialas/51347/51347_materialas.jpg",
+      "fecha": 1519196603000
+    },
+    {
+      "tipo": "formafarmac",
+      "url": "https://cima.aemps.es/cima/fotos/thumbnails/formafarmac/51347/51347_formafarmac.jpg",
+      "fecha": 1519196602000
+    }
+  ],
+  "principiosActivos": [
+    {
+      "id": 176,
+      "codigo": "176A",
+      "nombre": "ACETILSALICILICO ACIDO",
+      "cantidad": "400",
+      "unidad": "mg",
+      "orden": 1
+    },
+    {
+      "id": 61,
+      "codigo": "61A",
+      "nombre": "ASCORBICO ACIDO",
+      "cantidad": "240",
+      "unidad": "mg",
+      "orden": 2
+    }
+  ],
+  "excipientes": [
+    {
+      "id": 1833,
+      "nombre": "HIDROGENOCARBONATO DE SODIO",
+      "cantidad": "900",
+      "unidad": "mg",
+      "orden": 1
+    },
+    {
+      "id": 18303,
+      "nombre": "CARBONATO DE SODIO",
+      "cantidad": "200",
+      "unidad": "mg",
+      "orden": 2
+    },
+    {
+      "id": 2362,
+      "nombre": "CITRATO DE SODIO (E-331)",
+      "cantidad": "1242,0",
+      "unidad": "mg",
+      "orden": 9
+    }
+  ],
+  "atcs": [
+    {
+      "codigo": "N02B",
+      "nombre": "OTROS ANALGESICOS Y ANTIPIRETICOS",
+      "nivel": 3
+    },
+    {
+      "codigo": "N02BA",
+      "nombre": "Acido salicilico y derivados",
+      "nivel": 4
+    },
+    {
+      "codigo": "N02BA51",
+      "nombre": "Acido acetilsalicilico, combinaciones excluyendo psicolepticos",
+      "nivel": 5
+    }
+  ],
+  "vtm": {
+    "id": 139011000140103,
+    "nombre": "ácido acetilsalicílico + ácido ascórbico"
+  },
+  "dcp": {
+    "id": 60791000140101,
+    "nombre": "Ácido acetilsalicílico/Ácido ascórbico 400 mg/240 mg comprimido efervescente"
+  },
+  "dcpf": {
+    "id": 60811000140102,
+    "nombre": "Ácido acetilsalicílico/Ácido ascórbico 400 mg/240 mg 10 comprimidos efervescentes"
+  }
+}

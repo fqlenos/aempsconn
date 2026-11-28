@@ -1,0 +1,32 @@
+[
+  {
+    "seccion": "1",
+    "titulo": "NOMBRE DEL MEDICAMENTO",
+    "orden": 1
+  },
+  {
+    "seccion": "2",
+    "titulo": "COMPOSICIÓN CUALITATIVA Y CUANTITATIVA",
+    "orden": 1
+  },
+  {
+    "seccion": "2.2.1",
+    "titulo": "Excipiente(s) con efecto conocido",
+    "orden": 4
+  },
+  {
+    "seccion": "3",
+    "titulo": "FORMA FARMACÉUTICA",
+    "orden": 1
+  },
+  {
+    "seccion": "4",
+    "titulo": "DATOS CLÍNICOS",
+    "orden": 1
+  },
+  {
+    "seccion": "4.1",
+    "titulo": "Indicaciones terapéuticas",
+    "orden": 2
+  }
+]

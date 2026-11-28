@@ -1,0 +1,151 @@
+{
+  "totalFilas": 35,
+  "pagina": 1,
+  "tamanioPagina": 200,
+  "resultados": [
+    {
+      "nregistro": "40876",
+      "nombre": "ALKA-SELTZER 2,1 g COMPRIMIDOS EFERVESCENTES",
+      "labtitular": "Bayer Hispania S.L.",
+      "labcomercializador": "Bayer Hispania S.L.",
+      "cpresc": "Sin Receta",
+      "estado": {
+        "aut": -147402000000
+      },
+      "comerc": true,
+      "receta": false,
+      "generico": false,
+      "conduc": false,
+      "triangulo": false,
+      "huerfano": false,
+      "biosimilar": false,
+      "nosustituible": {
+        "id": 0,
+        "nombre": "N/A"
+      },
+      "psum": false,
+      "notas": false,
+      "materialesInf": false,
+      "ema": false,
+      "docs": [
+        {
+          "tipo": 1,
+          "url": "https://cima.aemps.es/cima/pdfs/ft/40876/FT_40876.pdf",
+          "urlHtml": "https://cima.aemps.es/cima/dochtml/ft/40876/FT_40876.html",
+          "secc": true,
+          "fecha": 1667951319000
+        },
+        {
+          "tipo": 2,
+          "url": "https://cima.aemps.es/cima/pdfs/p/40876/P_40876.pdf",
+          "urlHtml": "https://cima.aemps.es/cima/dochtml/p/40876/P_40876.html",
+          "secc": true,
+          "fecha": 1667951330000
+        }
+      ],
+      "fotos": [
+        {
+          "tipo": "materialas",
+          "url": "https://cima.aemps.es/cima/fotos/thumbnails/materialas/40876/40876_materialas.jpg",
+          "fecha": 1519196136000
+        },
+        {
+          "tipo": "formafarmac",
+          "url": "https://cima.aemps.es/cima/fotos/thumbnails/formafarmac/40876/40876_formafarmac.jpg",
+          "fecha": 1519196135000
+        }
+      ],
+      "viasAdministracion": [
+        {
+          "id": 48,
+          "nombre": "VÍA ORAL"
+        }
+      ],
+      "formaFarmaceutica": {
+        "id": 43,
+        "nombre": "COMPRIMIDO EFERVESCENTE"
+      },
+      "formaFarmaceuticaSimplificada": {
+        "id": 13,
+        "nombre": "COMPRIMIDO EFERVESCENTE"
+      },
+      "vtm": {
+        "id": 57376006,
+        "nombre": "sodio bicarbonato"
+      },
+      "dosis": "2.081,8 mg"
+    },
+    {
+      "nregistro": "85630",
+      "nombre": "ALMAGATO STADAPHARM 1,5 G SUSPENSION ORAL",
+      "labtitular": "Laboratorio Stada S.L.",
+      "labcomercializador": "Laboratorio Stada S.L.",
+      "cpresc": "Sin Receta",
+      "estado": {
+        "aut": 1607468400000
+      },
+      "comerc": true,
+      "receta": false,
+      "generico": false,
+      "conduc": false,
+      "triangulo": false,
+      "huerfano": false,
+      "biosimilar": false,
+      "nosustituible": {
+        "id": 0,
+        "nombre": "N/A"
+      },
+      "psum": false,
+      "notas": false,
+      "materialesInf": false,
+      "ema": false,
+      "docs": [
+        {
+          "tipo": 1,
+          "url": "https://cima.aemps.es/cima/pdfs/ft/85630/FT_85630.pdf",
+          "urlHtml": "https://cima.aemps.es/cima/dochtml/ft/85630/FT_85630.html",
+          "secc": true,
+          "fecha": 1718317326000
+        },
+        {
+          "tipo": 2,
+          "url": "https://cima.aemps.es/cima/pdfs/p/85630/P_85630.pdf",
+          "urlHtml": "https://cima.aemps.es/cima/dochtml/p/85630/P_85630.html",
+          "secc": true,
+          "fecha": 1718317338000
+        }
+      ],
+      "fotos": [
+        {
+          "tipo": "materialas",
+          "url": "https://cima.aemps.es/cima/fotos/thumbnails/materialas/85630/85630_materialas.jpg",
+          "fecha": 1686657640000
+        },
+        {
+          "tipo": "formafarmac",
+          "url": "https://cima.aemps.es/cima/fotos/thumbnails/formafarmac/85630/85630_formafarmac.jpg",
+          "fecha": 1686657642000
+        }
+      ],
+      "viasAdministracion": [
+        {
+          "id": 48,
+          "nombre": "VÍA ORAL"
+        }
+      ],
+      "formaFarmaceutica": {
+        "id": 6,
+        "nombre": "SUSPENSIÓN ORAL"
+      },
+      "formaFarmaceuticaSimplificada": {
+        "id": 93,
+        "nombre": "SOLUCIÓN/SUSPENSIÓN ORAL"
+      },
+      "vtm": {
+        "id": 139351000140100,
+        "nombre": "almagato"
+      },
+      "dosis": "1,5 g"
+    }
+  ]
+}
